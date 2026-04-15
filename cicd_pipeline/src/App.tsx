@@ -99,7 +99,7 @@ function App() {
           <div className="hero-visual">
             <div className="hero-card">
               <div className="card-label">Most loved</div>
-              <div className="card-type">Mountain trek</div>
+              <div className="card-type">Wild Mountain trek</div>
               <h2>Himalayan sunrise route</h2>
               <p>Explore remote highland passes, crystal lakes, and village hospitality.</p>
               <div className="card-footer">
